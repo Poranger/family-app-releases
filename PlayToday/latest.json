@@ -1,0 +1,11 @@
+{
+  "package": "com.qinzi.playtoday",
+  "version": "1.8.0",
+  "bytes": 1035478,
+  "sha256": "a45b301074c77f0986203b6f746d8d3e253f398be5b358caca4fa38b0c3660cb",
+  "notes": [
+    "一键下载并打开安装界面",
+    "支持断点续传和自动重试",
+    "保留夸克备用下载"
+  ]
+}
